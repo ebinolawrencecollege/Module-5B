@@ -18,8 +18,40 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 
 ## 💻 Program
 
-Add code here
+```python
+import pandas as pd
+
+# Create the first DataFrame
+student_data1 = {
+    'Student': ['Alice', 'Bob'],
+    'Marks': [85, 90]
+}
+df1 = pd.DataFrame(student_data1)
+
+# Create the second DataFrame
+student_data2 = {
+    'Student': ['Charlie', 'David'],
+    'Marks': [88, 92]
+}
+df2 = pd.DataFrame(student_data2)
+
+# Join the DataFrames row-wise
+combined_df = pd.concat([df1, df2], axis=0, ignore_index=True)
+
+print("Combined DataFrame:")
+print(combined_df)
+```
 
 ## Output
 
+```text
+Combined DataFrame:
+   Student  Marks
+0    Alice     85
+1      Bob     90
+2  Charlie     88
+3    David     92
+```
+
 ## Result
+Thus, the Pandas program to join two DataFrames along rows was executed successfully.
